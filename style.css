@@ -1,0 +1,131 @@
+/* style.css */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+  }
+  
+nav {
+  background: linear-gradient(90deg, #004080, #0066cc); /* Mavi gradient */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  border-radius: 0 0 12px 12px;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+}
+
+nav li {
+  margin: 0;
+  position: relative;
+}
+
+nav a {
+  display: block;
+  padding: 15px 20px;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+/* Hover zamanı rəng açıq göy olsun */
+nav a:hover {
+  color: #66d9ff; /* zərif açıq mavi */
+}
+
+/* Alt xətt animasiyası */
+nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 5px;
+  width: 0;
+  height: 3px;
+  background-color: #66d9ff; /* hover rəngi ilə uyğun xətt */
+  transition: width 0.3s ease;
+  border-radius: 2px;
+}
+
+nav a:hover::after {
+  width: 100%;
+}
+  
+  main {
+    padding: 20px;
+  }
+  
+  .carousel {
+    max-width: 600px;
+    margin: 40px auto;
+    text-align: center;
+  }
+
+  .carousel img {
+    width: 100%;
+    height: auto;
+    display: none;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 20px;
+  }
+
+  .carousel img.active {
+    display: block;
+  }
+
+  .buttons {
+    text-align: center;
+    margin-top: 20px;
+  }
+  
+  .buttons button {
+    padding: 12px 20px;
+    margin: 0 10px;
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+    background-color: #004080;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+  }
+  
+  .buttons button:hover {
+    background-color: #0066cc;
+    transform: scale(1.05);
+  }
+
+  h1 {
+    text-align: center;
+    font-size: 32px;
+    color: #004080;
+    margin-top: 30px;
+  }
+
+  .metn {
+    font-family: "Georgia", serif;     /* Zərif şrift */
+    font-size: 18px;                   /* Şrift ölçüsü */
+    line-height: 1.8;                  /* Oxunaqlı sətir aralığı */
+    color: #2c3e50;                    /* Mətn rəngi */
+    background: #fdfdfd;               /* Açıq arxa fon */
+    padding: 20px;                     /* Daxili boşluq */
+    border-left: 5px solid #3498db;    /* Sol tərəfdə rəngli xətt */
+    border-radius: 8px;                /* Künclərin yumrulanması */
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1); /* Kölgə effekti */
+    text-align: justify;               /* Mətnin bərabər düzülməsi */
+  }
+
+  
+  .metn::first-letter {
+    font-size: 28px;
+    font-weight: bold;
+    color: #e74c3c;
+  }
